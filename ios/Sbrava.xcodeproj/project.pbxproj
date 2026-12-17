@@ -1,0 +1,810 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		160385AB82C2A38F9569CB3B /* RecordingAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3869945FD88DBAFBF5F062B0 /* RecordingAttributes.swift */; };
+		1F8D783A2E47F5D899735339 /* VoiceCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D7B0DBAA5D335D9A9578F63 /* VoiceCoach.swift */; };
+		25BEE6136F02643FF7232A78 /* TrailMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2B4ECAB621323EAC696A3DF /* TrailMapView.swift */; };
+		34E63A06325456C88B99DE71 /* Activity.swift in Sources */ = {isa = PBXBuildFile; fileRef = B62719D257D74413F5E0B562 /* Activity.swift */; };
+		392027789F6DDC1410D721A8 /* RecordingAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3869945FD88DBAFBF5F062B0 /* RecordingAttributes.swift */; };
+		3A91C72E8595AF13DD533AD7 /* RecordingLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E8EEAE3B764687D70358FFA /* RecordingLiveActivity.swift */; };
+		3AB0201EB23F4C582C803ACA /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03D5A212A91652E630923853 /* HomeView.swift */; };
+		3CABE0D0D54951E82C77A27E /* HealthExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26C609B98781E4114BFF4145 /* HealthExporter.swift */; };
+		47BC40CEBBA2CED0781D7361 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = E76D63E9A8DDB4684FC78BAA /* Components.swift */; };
+		4AAF6AB611659AEF6A13DD22 /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD3A652EB549E12508523763 /* DemoData.swift */; };
+		547F01861A4100F2BA3B1138 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1612311ED8A8D34F5330BF14 /* RootView.swift */; };
+		5DCEC5E99172CD82127746A0 /* map-styles in Resources */ = {isa = PBXBuildFile; fileRef = D0879956C3649CA78DF0CF7F /* map-styles */; };
+		61C802C6C217B2F165D0A8A9 /* GPX.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55C003334FCBEE9BA2DC6216 /* GPX.swift */; };
+		62E6612B7A4453989CD3B4DE /* SbravaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A63C92B9A91DA03EEBE393 /* SbravaApp.swift */; };
+		636BD43B271124A45F605BCD /* HeartRateMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14B674E6C9A7173CD4254ACE /* HeartRateMonitor.swift */; };
+		67FE7C72FFE78BC66CA55706 /* LiveActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BE34EF1AEF728BF231007F3 /* LiveActivityController.swift */; };
+		6AC65D26746EC3D2D042A6AD /* MatchingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F91907748F1583F5AE8660E2 /* MatchingService.swift */; };
+		70BD7A014D6AF068BFC41422 /* RecordView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C27925D3572FB094CCF1212B /* RecordView.swift */; };
+		73FB3886AF8F75734AE4063B /* ActivityDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5041FE280DC39506B8BF8A9B /* ActivityDetailView.swift */; };
+		745F6AAC5AEFDB453334A0A3 /* RecordingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = F94E4BB232116C103EFF9C8A /* RecordingSession.swift */; };
+		7949AACDBE3A110EDAA2CE30 /* MapLibre in Frameworks */ = {isa = PBXBuildFile; productRef = 51776AC0BF5197A46713F32D /* MapLibre */; };
+		7A859B330AD0C70593F906E6 /* Sport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C084FE60D2DDC7EBDCDD800 /* Sport.swift */; };
+		88607FD5EE4742D47783845B /* Progress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8195FFFFD051F9D053760522 /* Progress.swift */; };
+		8A5C5914A8381D0C93BB5738 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED10319E2A93847E0DF54954 /* Assets.xcassets */; };
+		8F58B8F9AC21C3E0A67BF3DA /* AutoDetectCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9810EF41A39F731DAC015296 /* AutoDetectCoordinator.swift */; };
+		93A798094170E27BD00D22CC /* ActivityDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BF1760545817B8B5C20CA35 /* ActivityDetector.swift */; };
+		9DD9162E373D9A24208715C6 /* GPSFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE9468CDA0F288973493F591 /* GPSFilter.swift */; };
+		A7B8F7B32DD974C27BD915D2 /* SensorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46F375CCAB7988546B7FDFDB /* SensorsView.swift */; };
+		B51299B08C0AC9C4BE5A81E9 /* TrackingSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 554E95B829CCF1A201DBFECD /* TrackingSettings.swift */; };
+		BBF3ADCD20A60FD484F5B386 /* TrackingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A128BCCD513169689ACD31B2 /* TrackingTests.swift */; };
+		C07047CB4F741CC83F255477 /* LocationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3FD832E21F24D7ADFB404CE /* LocationEngine.swift */; };
+		CBF804AFF64C74FF590E8A9B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 802C1942D78F04945CE294B3 /* SettingsView.swift */; };
+		D15E8589F200C7126E1A7865 /* SbravaWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 88A82CC643C65D7B524444F4 /* SbravaWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DBFBBCEC0DCA652A94EE0ABF /* Format.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C068AAFFD21ECC038712120 /* Format.swift */; };
+		E70051DE2EBA536CBBBC5B95 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AE39B8416C7E6A459CC6CA7 /* Theme.swift */; };
+		EB90A62ED3EE2AB5B18145ED /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF2DF35E4C1CBCE07008975C /* ProfileView.swift */; };
+		EE5957CE6A8442737959D591 /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 785B5D0403AA6F744B455C50 /* Notifications.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7556EC980BF26A5641D76C2F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05B81AB930E7FCAAFD5E5328 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 129FC0FBE35EAD93B5754E01;
+			remoteInfo = Sbrava;
+		};
+		E21320A89DE95C7A0EF1C4AE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 05B81AB930E7FCAAFD5E5328 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3E1781B8D3CDE3EF34980136;
+			remoteInfo = SbravaWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F90DA8A1FDB621986FCE4496 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D15E8589F200C7126E1A7865 /* SbravaWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03D5A212A91652E630923853 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		0E8EEAE3B764687D70358FFA /* RecordingLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingLiveActivity.swift; sourceTree = "<group>"; };
+		14B674E6C9A7173CD4254ACE /* HeartRateMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRateMonitor.swift; sourceTree = "<group>"; };
+		1612311ED8A8D34F5330BF14 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		1AE39B8416C7E6A459CC6CA7 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		1BF1760545817B8B5C20CA35 /* ActivityDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityDetector.swift; sourceTree = "<group>"; };
+		1C084FE60D2DDC7EBDCDD800 /* Sport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sport.swift; sourceTree = "<group>"; };
+		26C609B98781E4114BFF4145 /* HealthExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthExporter.swift; sourceTree = "<group>"; };
+		3869945FD88DBAFBF5F062B0 /* RecordingAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingAttributes.swift; sourceTree = "<group>"; };
+		46F375CCAB7988546B7FDFDB /* SensorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorsView.swift; sourceTree = "<group>"; };
+		5041FE280DC39506B8BF8A9B /* ActivityDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityDetailView.swift; sourceTree = "<group>"; };
+		50A267BC61DCA51F767D2A89 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		554E95B829CCF1A201DBFECD /* TrackingSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingSettings.swift; sourceTree = "<group>"; };
+		55C003334FCBEE9BA2DC6216 /* GPX.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GPX.swift; sourceTree = "<group>"; };
+		59A7D350ACE2D03EE38C0C16 /* Sbrava.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Sbrava.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		785B5D0403AA6F744B455C50 /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
+		7BE34EF1AEF728BF231007F3 /* LiveActivityController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityController.swift; sourceTree = "<group>"; };
+		802C1942D78F04945CE294B3 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		8195FFFFD051F9D053760522 /* Progress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Progress.swift; sourceTree = "<group>"; };
+		88A82CC643C65D7B524444F4 /* SbravaWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SbravaWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D7B0DBAA5D335D9A9578F63 /* VoiceCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCoach.swift; sourceTree = "<group>"; };
+		94E4A29CE6AF8C6DB55D4595 /* SbravaTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SbravaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9810EF41A39F731DAC015296 /* AutoDetectCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoDetectCoordinator.swift; sourceTree = "<group>"; };
+		9C068AAFFD21ECC038712120 /* Format.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Format.swift; sourceTree = "<group>"; };
+		A128BCCD513169689ACD31B2 /* TrackingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingTests.swift; sourceTree = "<group>"; };
+		A1A63C92B9A91DA03EEBE393 /* SbravaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SbravaApp.swift; sourceTree = "<group>"; };
+		AEF0B833BE88D4FA5B5462D4 /* Sbrava.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Sbrava.entitlements; sourceTree = "<group>"; };
+		B5B8F058690CDDA6AE77C378 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B62719D257D74413F5E0B562 /* Activity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Activity.swift; sourceTree = "<group>"; };
+		C27925D3572FB094CCF1212B /* RecordView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordView.swift; sourceTree = "<group>"; };
+		CF2F17CCE20BB40FD129FA02 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+		D0879956C3649CA78DF0CF7F /* map-styles */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "map-styles"; path = "../map-styles"; sourceTree = SOURCE_ROOT; };
+		D2B4ECAB621323EAC696A3DF /* TrailMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrailMapView.swift; sourceTree = "<group>"; };
+		DD3A652EB549E12508523763 /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoData.swift; sourceTree = "<group>"; };
+		DF2DF35E4C1CBCE07008975C /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		E3FD832E21F24D7ADFB404CE /* LocationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationEngine.swift; sourceTree = "<group>"; };
+		E76D63E9A8DDB4684FC78BAA /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		ED10319E2A93847E0DF54954 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F91907748F1583F5AE8660E2 /* MatchingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchingService.swift; sourceTree = "<group>"; };
+		F94E4BB232116C103EFF9C8A /* RecordingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordingSession.swift; sourceTree = "<group>"; };
+		FE9468CDA0F288973493F591 /* GPSFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GPSFilter.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B1C5BFA5707DAACF404FC203 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7949AACDBE3A110EDAA2CE30 /* MapLibre in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		088C28096465354ED95D7895 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				D2B4ECAB621323EAC696A3DF /* TrailMapView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		10BBA55D262BA3CD732A0403 /* Sbrava */ = {
+			isa = PBXGroup;
+			children = (
+				ED10319E2A93847E0DF54954 /* Assets.xcassets */,
+				50A267BC61DCA51F767D2A89 /* Info.plist */,
+				AEF0B833BE88D4FA5B5462D4 /* Sbrava.entitlements */,
+				BA76303335DB533A2B579705 /* App */,
+				8D6AC275EB2FA2C7B6FD07F6 /* DesignSystem */,
+				757D4B8DBBCBDEFE5EBCA8CE /* Features */,
+				088C28096465354ED95D7895 /* Map */,
+				12277590F1C9C858B44D42E6 /* Models */,
+				B451E4DA081A2313A3D579F4 /* Tracking */,
+			);
+			path = Sbrava;
+			sourceTree = "<group>";
+		};
+		12277590F1C9C858B44D42E6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B62719D257D74413F5E0B562 /* Activity.swift */,
+				DD3A652EB549E12508523763 /* DemoData.swift */,
+				9C068AAFFD21ECC038712120 /* Format.swift */,
+				55C003334FCBEE9BA2DC6216 /* GPX.swift */,
+				8195FFFFD051F9D053760522 /* Progress.swift */,
+				1C084FE60D2DDC7EBDCDD800 /* Sport.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1F446CA277FD4A903D30D678 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				3869945FD88DBAFBF5F062B0 /* RecordingAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		3F7D5A1645E4B4629974EDA2 /* Record */ = {
+			isa = PBXGroup;
+			children = (
+				C27925D3572FB094CCF1212B /* RecordView.swift */,
+			);
+			path = Record;
+			sourceTree = "<group>";
+		};
+		69EE89F02A2E5B30CED63A34 /* SbravaWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				B5B8F058690CDDA6AE77C378 /* Info.plist */,
+				0E8EEAE3B764687D70358FFA /* RecordingLiveActivity.swift */,
+			);
+			path = SbravaWidgets;
+			sourceTree = "<group>";
+		};
+		757D4B8DBBCBDEFE5EBCA8CE /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				A1934DE43375644B1D550D1C /* Activity */,
+				D20F36E9BBEA5644555914D7 /* Home */,
+				7CDFF40FB1476B7EC98769A2 /* Profile */,
+				3F7D5A1645E4B4629974EDA2 /* Record */,
+				D153C16D81011893E175D450 /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		7CDFF40FB1476B7EC98769A2 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				DF2DF35E4C1CBCE07008975C /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		7E9F7EF4156730DDD6C83F40 /* sbrava */ = {
+			isa = PBXGroup;
+			children = (
+				D0879956C3649CA78DF0CF7F /* map-styles */,
+			);
+			name = sbrava;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		84CC4AD2DCAD31DCA0C99A6E /* SbravaTests */ = {
+			isa = PBXGroup;
+			children = (
+				A128BCCD513169689ACD31B2 /* TrackingTests.swift */,
+			);
+			path = SbravaTests;
+			sourceTree = "<group>";
+		};
+		8D6AC275EB2FA2C7B6FD07F6 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				E76D63E9A8DDB4684FC78BAA /* Components.swift */,
+				1AE39B8416C7E6A459CC6CA7 /* Theme.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		9D5CABCC3DDD564616CD8E80 = {
+			isa = PBXGroup;
+			children = (
+				D7A6B788C9ED96C1AF617A7C /* Config */,
+				10BBA55D262BA3CD732A0403 /* Sbrava */,
+				7E9F7EF4156730DDD6C83F40 /* sbrava */,
+				84CC4AD2DCAD31DCA0C99A6E /* SbravaTests */,
+				69EE89F02A2E5B30CED63A34 /* SbravaWidgets */,
+				1F446CA277FD4A903D30D678 /* Shared */,
+				ECA08729FF631E687B84CB13 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1934DE43375644B1D550D1C /* Activity */ = {
+			isa = PBXGroup;
+			children = (
+				5041FE280DC39506B8BF8A9B /* ActivityDetailView.swift */,
+			);
+			path = Activity;
+			sourceTree = "<group>";
+		};
+		B451E4DA081A2313A3D579F4 /* Tracking */ = {
+			isa = PBXGroup;
+			children = (
+				1BF1760545817B8B5C20CA35 /* ActivityDetector.swift */,
+				9810EF41A39F731DAC015296 /* AutoDetectCoordinator.swift */,
+				FE9468CDA0F288973493F591 /* GPSFilter.swift */,
+				26C609B98781E4114BFF4145 /* HealthExporter.swift */,
+				14B674E6C9A7173CD4254ACE /* HeartRateMonitor.swift */,
+				7BE34EF1AEF728BF231007F3 /* LiveActivityController.swift */,
+				E3FD832E21F24D7ADFB404CE /* LocationEngine.swift */,
+				F91907748F1583F5AE8660E2 /* MatchingService.swift */,
+				785B5D0403AA6F744B455C50 /* Notifications.swift */,
+				F94E4BB232116C103EFF9C8A /* RecordingSession.swift */,
+				554E95B829CCF1A201DBFECD /* TrackingSettings.swift */,
+				8D7B0DBAA5D335D9A9578F63 /* VoiceCoach.swift */,
+			);
+			path = Tracking;
+			sourceTree = "<group>";
+		};
+		BA76303335DB533A2B579705 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1612311ED8A8D34F5330BF14 /* RootView.swift */,
+				A1A63C92B9A91DA03EEBE393 /* SbravaApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D153C16D81011893E175D450 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				46F375CCAB7988546B7FDFDB /* SensorsView.swift */,
+				802C1942D78F04945CE294B3 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		D20F36E9BBEA5644555914D7 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				03D5A212A91652E630923853 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		D7A6B788C9ED96C1AF617A7C /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				CF2F17CCE20BB40FD129FA02 /* Secrets.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		ECA08729FF631E687B84CB13 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				59A7D350ACE2D03EE38C0C16 /* Sbrava.app */,
+				94E4A29CE6AF8C6DB55D4595 /* SbravaTests.xctest */,
+				88A82CC643C65D7B524444F4 /* SbravaWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0F96F64A40F87C4100BE6061 /* SbravaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B68F01237EE47C025227D1D4 /* Build configuration list for PBXNativeTarget "SbravaTests" */;
+			buildPhases = (
+				F7D7F5527DB01408F89DC70C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				89273D093478F22B85821D8C /* PBXTargetDependency */,
+			);
+			name = SbravaTests;
+			packageProductDependencies = (
+			);
+			productName = SbravaTests;
+			productReference = 94E4A29CE6AF8C6DB55D4595 /* SbravaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		129FC0FBE35EAD93B5754E01 /* Sbrava */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6FC5596DEC6EF126EBAA79C3 /* Build configuration list for PBXNativeTarget "Sbrava" */;
+			buildPhases = (
+				1F912ADB34C68748289EBC41 /* Sources */,
+				6ECE046781FF5F522E97FFF6 /* Resources */,
+				B1C5BFA5707DAACF404FC203 /* Frameworks */,
+				F90DA8A1FDB621986FCE4496 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				791B0DFAD2D8484D8E57D1C3 /* PBXTargetDependency */,
+			);
+			name = Sbrava;
+			packageProductDependencies = (
+				51776AC0BF5197A46713F32D /* MapLibre */,
+			);
+			productName = Sbrava;
+			productReference = 59A7D350ACE2D03EE38C0C16 /* Sbrava.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3E1781B8D3CDE3EF34980136 /* SbravaWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1263605848B6803B064238F /* Build configuration list for PBXNativeTarget "SbravaWidgets" */;
+			buildPhases = (
+				5C95ECAE88E43800395ED475 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SbravaWidgets;
+			packageProductDependencies = (
+			);
+			productName = SbravaWidgets;
+			productReference = 88A82CC643C65D7B524444F4 /* SbravaWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		05B81AB930E7FCAAFD5E5328 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0F96F64A40F87C4100BE6061 = {
+						DevelopmentTeam = DA596D32QB;
+						ProvisioningStyle = Automatic;
+					};
+					129FC0FBE35EAD93B5754E01 = {
+						DevelopmentTeam = DA596D32QB;
+						ProvisioningStyle = Automatic;
+					};
+					3E1781B8D3CDE3EF34980136 = {
+						DevelopmentTeam = DA596D32QB;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 756101B34C6F0CE26E9999C8 /* Build configuration list for PBXProject "Sbrava" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9D5CABCC3DDD564616CD8E80;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C3E0D16761110919B166E945 /* XCRemoteSwiftPackageReference "maplibre-gl-native-distribution" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ECA08729FF631E687B84CB13 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				129FC0FBE35EAD93B5754E01 /* Sbrava */,
+				3E1781B8D3CDE3EF34980136 /* SbravaWidgets */,
+				0F96F64A40F87C4100BE6061 /* SbravaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6ECE046781FF5F522E97FFF6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A5C5914A8381D0C93BB5738 /* Assets.xcassets in Resources */,
+				5DCEC5E99172CD82127746A0 /* map-styles in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1F912ADB34C68748289EBC41 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				34E63A06325456C88B99DE71 /* Activity.swift in Sources */,
+				73FB3886AF8F75734AE4063B /* ActivityDetailView.swift in Sources */,
+				93A798094170E27BD00D22CC /* ActivityDetector.swift in Sources */,
+				8F58B8F9AC21C3E0A67BF3DA /* AutoDetectCoordinator.swift in Sources */,
+				47BC40CEBBA2CED0781D7361 /* Components.swift in Sources */,
+				4AAF6AB611659AEF6A13DD22 /* DemoData.swift in Sources */,
+				DBFBBCEC0DCA652A94EE0ABF /* Format.swift in Sources */,
+				9DD9162E373D9A24208715C6 /* GPSFilter.swift in Sources */,
+				61C802C6C217B2F165D0A8A9 /* GPX.swift in Sources */,
+				3CABE0D0D54951E82C77A27E /* HealthExporter.swift in Sources */,
+				636BD43B271124A45F605BCD /* HeartRateMonitor.swift in Sources */,
+				3AB0201EB23F4C582C803ACA /* HomeView.swift in Sources */,
+				67FE7C72FFE78BC66CA55706 /* LiveActivityController.swift in Sources */,
+				C07047CB4F741CC83F255477 /* LocationEngine.swift in Sources */,
+				6AC65D26746EC3D2D042A6AD /* MatchingService.swift in Sources */,
+				EE5957CE6A8442737959D591 /* Notifications.swift in Sources */,
+				EB90A62ED3EE2AB5B18145ED /* ProfileView.swift in Sources */,
+				88607FD5EE4742D47783845B /* Progress.swift in Sources */,
+				70BD7A014D6AF068BFC41422 /* RecordView.swift in Sources */,
+				392027789F6DDC1410D721A8 /* RecordingAttributes.swift in Sources */,
+				745F6AAC5AEFDB453334A0A3 /* RecordingSession.swift in Sources */,
+				547F01861A4100F2BA3B1138 /* RootView.swift in Sources */,
+				62E6612B7A4453989CD3B4DE /* SbravaApp.swift in Sources */,
+				A7B8F7B32DD974C27BD915D2 /* SensorsView.swift in Sources */,
+				CBF804AFF64C74FF590E8A9B /* SettingsView.swift in Sources */,
+				7A859B330AD0C70593F906E6 /* Sport.swift in Sources */,
+				E70051DE2EBA536CBBBC5B95 /* Theme.swift in Sources */,
+				B51299B08C0AC9C4BE5A81E9 /* TrackingSettings.swift in Sources */,
+				25BEE6136F02643FF7232A78 /* TrailMapView.swift in Sources */,
+				1F8D783A2E47F5D899735339 /* VoiceCoach.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5C95ECAE88E43800395ED475 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				160385AB82C2A38F9569CB3B /* RecordingAttributes.swift in Sources */,
+				3A91C72E8595AF13DD533AD7 /* RecordingLiveActivity.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7D7F5527DB01408F89DC70C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBF3ADCD20A60FD484F5B386 /* TrackingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		791B0DFAD2D8484D8E57D1C3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3E1781B8D3CDE3EF34980136 /* SbravaWidgets */;
+			targetProxy = E21320A89DE95C7A0EF1C4AE /* PBXContainerItemProxy */;
+		};
+		89273D093478F22B85821D8C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 129FC0FBE35EAD93B5754E01 /* Sbrava */;
+			targetProxy = 7556EC980BF26A5641D76C2F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		16DAA59E6944B6DA491ECF38 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = SbravaWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = it.davideghiotto.sbrava.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		2A44843F61B7344E01DAE30E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = DA596D32QB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		37AB8D1748AD9728BC65C131 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CF2F17CCE20BB40FD129FA02 /* Secrets.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sbrava/Sbrava.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sbrava/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = it.davideghiotto.sbrava;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		56F366F23B3E0631C13B2531 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CF2F17CCE20BB40FD129FA02 /* Secrets.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Sbrava/Sbrava.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Sbrava/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = it.davideghiotto.sbrava;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A227041F1C724BA2B71B2C0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DA596D32QB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B5DBCB4278A4B85BCCD67949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = SbravaWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = it.davideghiotto.sbrava.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		CCBFE9F1FBD2D6FC6A2D40CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = it.davideghiotto.SbravaTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sbrava.app/Sbrava";
+			};
+			name = Release;
+		};
+		E737628ABDDC0FB40D62039C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = it.davideghiotto.SbravaTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Sbrava.app/Sbrava";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6FC5596DEC6EF126EBAA79C3 /* Build configuration list for PBXNativeTarget "Sbrava" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56F366F23B3E0631C13B2531 /* Debug */,
+				37AB8D1748AD9728BC65C131 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		756101B34C6F0CE26E9999C8 /* Build configuration list for PBXProject "Sbrava" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2A44843F61B7344E01DAE30E /* Debug */,
+				A227041F1C724BA2B71B2C0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B68F01237EE47C025227D1D4 /* Build configuration list for PBXNativeTarget "SbravaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E737628ABDDC0FB40D62039C /* Debug */,
+				CCBFE9F1FBD2D6FC6A2D40CB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F1263605848B6803B064238F /* Build configuration list for PBXNativeTarget "SbravaWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16DAA59E6944B6DA491ECF38 /* Debug */,
+				B5DBCB4278A4B85BCCD67949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C3E0D16761110919B166E945 /* XCRemoteSwiftPackageReference "maplibre-gl-native-distribution" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/maplibre/maplibre-gl-native-distribution";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		51776AC0BF5197A46713F32D /* MapLibre */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = C3E0D16761110919B166E945 /* XCRemoteSwiftPackageReference "maplibre-gl-native-distribution" */;
+			productName = MapLibre;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 05B81AB930E7FCAAFD5E5328 /* Project object */;
+}

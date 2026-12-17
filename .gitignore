@@ -1,0 +1,7 @@
+ios/Sbrava.xcodeproj/xcuserdata/
+ios/Sbrava.xcodeproj/project.xcworkspace/xcuserdata/
+.DS_Store
+DerivedData/
+ios/Config/Secrets.xcconfig
+backend/api/node_modules/
+backend/.env

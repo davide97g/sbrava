@@ -1,0 +1,24 @@
+# Local dev: small Turin extract (BBBike has no Milano), ports on localhost, no Dokploy network.
+# docker compose -f compose.local.yml up --build
+services:
+  sbrava-api:
+    build: { context: ./api, network: host }   # local Docker DNS is flaky
+    environment:
+      VALHALLA_URL: http://sbrava-valhalla:8002
+      APP_TOKEN: dev-token
+    ports: ["127.0.0.1:8787:8787"]
+    depends_on: [sbrava-valhalla]
+  sbrava-valhalla:
+    image: ghcr.io/valhalla/valhalla-scripted:3.9.3
+    dns: [1.1.1.1, 8.8.8.8]
+    environment:
+      tile_urls: https://download.bbbike.org/osm/bbbike/Turin/Turin.osm.pbf
+      use_tiles_ignore_pbf: "True"
+      build_elevation: "False"
+      build_admins: "False"
+      build_time_zones: "False"
+      server_threads: "2"
+    ports: ["127.0.0.1:8002:8002"]
+    volumes: [valhalla-local:/custom_files]
+volumes:
+  valhalla-local:

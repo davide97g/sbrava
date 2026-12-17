@@ -1,0 +1,105 @@
+name: Sbrava
+options:
+  bundleIdPrefix: it.davideghiotto
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: DA596D32QB
+    CODE_SIGN_STYLE: Automatic
+packages:
+  MapLibre:
+    url: https://github.com/maplibre/maplibre-gl-native-distribution
+    from: "6.8.0"
+targets:
+  Sbrava:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sbrava
+      - path: Shared
+      - path: ../map-styles
+        type: folder
+        buildPhase: resources
+        optional: true
+    entitlements:
+      path: Sbrava/Sbrava.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+    dependencies:
+      - package: MapLibre
+      - target: SbravaWidgets
+        embed: true
+    configFiles:
+      Debug: Config/Secrets.xcconfig
+      Release: Config/Secrets.xcconfig
+    info:
+      path: Sbrava/Info.plist
+      properties:
+        CFBundleDisplayName: sbrava
+        SBRAVA_API_URL: $(SBRAVA_API_URL)
+        SBRAVA_API_TOKEN: $(SBRAVA_API_TOKEN)
+        CFBundleDevelopmentRegion: it
+        CFBundleLocalizations: [it]
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UIBackgroundModes: [location, audio, bluetooth-central]
+        UIRequiredDeviceCapabilities: [location-services, gps]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIUserInterfaceStyle: Dark
+        NSSupportsLiveActivities: true
+        NSLocationWhenInUseUsageDescription: "sbrava usa il GPS per registrare il percorso delle tue attività."
+        NSLocationAlwaysAndWhenInUseUsageDescription: "Con l'accesso 'Sempre' sbrava riconosce quando inizi a correre o pedalare e avvia la registrazione da sola, anche con lo schermo bloccato."
+        NSMotionUsageDescription: "sbrava usa i sensori di movimento per capire se stai camminando, correndo o pedalando, e per misurare il dislivello col barometro."
+        MLNTileCacheEnabled: true
+        NSBluetoothAlwaysUsageDescription: "sbrava si collega alla tua fascia cardio Bluetooth per registrare il battito durante le attività."
+        NSHealthShareUsageDescription: "sbrava legge il tuo peso per stimare le calorie."
+        NSHealthUpdateUsageDescription: "sbrava salva le tue attività in Salute: allenamento, percorso, distanza, calorie e battito."
+        UISupportsDocumentBrowser: false
+        LSSupportsOpeningDocumentsInPlace: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: it.davideghiotto.sbrava
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1"
+  SbravaWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: SbravaWidgets
+      - path: Shared
+    info:
+      path: SbravaWidgets/Info.plist
+      properties:
+        CFBundleDisplayName: sbrava
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: it.davideghiotto.sbrava.widgets
+        TARGETED_DEVICE_FAMILY: "1"
+        SKIP_INSTALL: true
+  SbravaTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [SbravaTests]
+    dependencies:
+      - target: Sbrava
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: true
+schemes:
+  Sbrava:
+    build:
+      targets:
+        Sbrava: all
+    test:
+      targets: [SbravaTests]

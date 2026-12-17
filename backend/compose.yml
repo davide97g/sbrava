@@ -1,0 +1,45 @@
+# sbrava backend on the homelab Dokploy.
+# Service names are prefixed: dokploy-network aliases are global across stacks.
+services:
+  sbrava-api:
+    build: ./api
+    restart: unless-stopped
+    environment:
+      NODE_ENV: production
+      PORT: "8787"
+      VALHALLA_URL: http://sbrava-valhalla:8002
+      APP_TOKEN: ${APP_TOKEN:?APP_TOKEN missing}
+      RATE_LIMIT_PER_MINUTE: ${RATE_LIMIT_PER_MINUTE:-60}
+    depends_on:
+      - sbrava-valhalla
+    networks:
+      - dokploy-network   # Traefik routes sbrava-api.davideghiotto.it here (port 8787)
+      - sbrava
+
+  # Map matching engine. First boot downloads the Italy extract and builds routing
+  # tiles into the volume (one-off, roughly an hour); later boots start in seconds.
+  sbrava-valhalla:
+    image: ghcr.io/valhalla/valhalla-scripted:3.9.3
+    restart: unless-stopped
+    environment:
+      tile_urls: ${VALHALLA_TILE_URLS:-https://download.geofabrik.de/europe/italy-latest.osm.pbf}
+      use_tiles_ignore_pbf: "True"
+      force_rebuild: "False"
+      build_elevation: "False"
+      build_admins: "True"
+      build_time_zones: "True"
+      build_tar: "True"
+      server_threads: "4"
+      serve_tiles: "True"
+    volumes:
+      - sbrava-valhalla:/custom_files
+    networks:
+      - sbrava        # never on dokploy-network: not public, and no alias clashes
+
+volumes:
+  sbrava-valhalla:
+
+networks:
+  dokploy-network:
+    external: true
+  sbrava:
