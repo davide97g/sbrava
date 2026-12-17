@@ -14,7 +14,7 @@ Feature di Strava replicate in ordine di priorità. `[x]` = presente nella v0.1.
 - [x] Salvataggio anti-crash (journal ogni 15 s, ripristino all'avvio)
 - [x] Mappe OSM (MapLibre + OpenFreeMap), 4 stili cartoon
 - [x] Avviso vocale a ogni km (passo, tempo, battito), avviso 2 min prima della chiusura automatica
-- [ ] Map matching opzionale sui sentieri OSM (snap del percorso), lato server: Valhalla su Dokploy
+- [x] Map matching su strade e sentieri OSM (Valhalla su Dokploy) + ripartizione terreno asfalto/sterrato/sentiero
 - [x] Fascia cardio Bluetooth (associazione, riconnessione automatica, grafico)
 - [ ] Sensori bici: cadenza, velocità, potenza
 - [x] Export in Salute: allenamento, percorso, distanza, calorie, battito
