@@ -1,4 +1,4 @@
-FROM node:24.22.3-alpine
+FROM node:24.24.0-alpine
 WORKDIR /app
 ENV NODE_ENV=production PORT=8787
 COPY package.json package-lock.json ./
